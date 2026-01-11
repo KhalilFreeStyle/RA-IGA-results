@@ -1,0 +1,5 @@
+deployment,variant,seeds,active_nodes_mean,active_nodes_std,best_gen_mean,best_gen_std,fitness_mean,fitness_std
+random,cv0,10,73.8,26.74,93.4,67.95,0.9424,0.02626
+random,cv1,10,147.6,6.04,165.3,23.54,0.88709,0.00728
+random,cv2,10,75.5,29.85,67.5,61.64,0.94115,0.02854
+random,cv3,10,77.9,29.62,78.5,68.47,0.93737,0.03193

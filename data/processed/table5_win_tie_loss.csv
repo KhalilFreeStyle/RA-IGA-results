@@ -1,0 +1,11 @@
+deployment,K,n_seeds,vs_IGA2018_win,vs_IGA2018_tie,vs_IGA2018_loss,vs_MMPA_win,vs_MMPA_tie,vs_MMPA_loss
+grid,40,20,13,4,3,20,0,0
+grid,50,20,15,4,1,20,0,0
+grid,60,20,13,5,2,20,0,0
+grid,70,20,12,4,4,20,0,0
+grid,80,20,7,10,3,20,0,0
+random,40,20,20,0,0,20,0,0
+random,50,20,17,2,1,20,0,0
+random,60,20,20,0,0,20,0,0
+random,70,20,19,1,0,20,0,0
+random,80,20,20,0,0,20,0,0

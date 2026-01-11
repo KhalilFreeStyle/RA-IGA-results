@@ -1,0 +1,5 @@
+deployment,variant,seeds,active_nodes_mean,active_nodes_std,best_gen_mean,best_gen_std,fitness_mean,fitness_std
+grid,cv0,10,62.8,1.66,87.7,51.57,0.95365,0.00125
+grid,cv1,10,142.0,3.52,156.4,27.99,0.89425,0.00264
+grid,cv2,10,63.2,1.6,68.7,54.34,0.95335,0.0012
+grid,cv3,10,64.0,1.55,55.7,53.77,0.95275,0.00116

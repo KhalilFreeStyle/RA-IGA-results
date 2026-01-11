@@ -1,0 +1,11 @@
+deployment,config_name,W1_active_min,W2_coverage,W3_connectivity,W4_energy,n_seeds,mean_active_nodes,std_active_nodes,feasible_pct
+grid,balanced,0.25,0.25,0.25,0.25,10,17.7,0.9486832980505138,100.0
+grid,coverage-focused,0.2,0.4,0.2,0.2,10,17.8,1.0327955589886446,100.0
+grid,energy-focused,0.2,0.2,0.2,0.4,10,17.7,0.6749485577105528,100.0
+grid,node-focused,0.5,0.2,0.2,0.1,10,17.5,0.9718253158075502,100.0
+grid,paper,0.3,0.2,0.2,0.3,10,17.6,0.8432740427115677,100.0
+random,balanced,0.25,0.25,0.25,0.25,10,19.5,1.0801234497346437,100.0
+random,coverage-focused,0.2,0.4,0.2,0.2,10,19.3,1.159501808728406,100.0
+random,energy-focused,0.2,0.2,0.2,0.4,10,19.5,1.5092308563562364,100.0
+random,node-focused,0.5,0.2,0.2,0.1,10,19.4,1.07496769977314,100.0
+random,paper,0.3,0.2,0.2,0.3,10,19.0,1.247219128924648,100.0

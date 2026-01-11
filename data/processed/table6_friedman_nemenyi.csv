@@ -1,0 +1,2 @@
+test,chi_squared,p_value,n_blocks,k_algorithms,avg_rank_RA-IGA,avg_rank_IGA2018,avg_rank_MMPA,nemenyi_CD_alpha005,diff_RAIGA_vs_IGA2018,diff_RAIGA_vs_MMPA,diff_IGA2018_vs_MMPA,sig_RAIGA_vs_IGA2018,sig_RAIGA_vs_MMPA,sig_IGA2018_vs_MMPA
+Friedman,364.0623376623375,8.80780806638658e-80,200,3,1.145,1.855,3.0,0.2343,0.71,1.855,1.145,True,True,True

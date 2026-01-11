@@ -1,0 +1,641 @@
+config_name,description,W1_active_min,W2_coverage,W3_connectivity,W4_energy,seed,deployment,nodes,targets,success,active_nodes,coverage_ratio,coverage_ok,connected_ok,feasible,fitness,runtime_s
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,4,random,300,80,True,21,1.0,True,True,True,0.9790000000000001,21.258612871170044
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,115,random,300,80,True,22,1.0,True,True,True,0.978,20.73223853111267
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,226,random,300,80,True,22,1.0,True,True,True,0.978,23.50430202484131
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,337,random,300,80,True,21,1.0,True,True,True,0.9790000000000001,21.58614206314087
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,448,random,300,80,True,21,1.0,True,True,True,0.9790000000000001,19.762635469436646
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,559,random,300,80,True,20,1.0,True,True,True,0.98,21.655104875564575
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,670,random,300,80,True,23,1.0,True,True,True,0.9770000000000001,25.86463189125061
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,781,random,300,80,True,21,1.0,True,True,True,0.9790000000000001,21.843130350112915
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,892,random,300,80,True,21,1.0,True,True,True,0.9790000000000001,21.24786114692688
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1003,random,300,80,True,22,1.0,True,True,True,0.978,20.796668529510498
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1114,random,300,80,True,21,1.0,True,True,True,0.9790000000000001,21.719653129577637
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1225,random,300,80,True,19,1.0,True,True,True,0.9810000000000001,20.777260303497314
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1336,random,300,80,True,22,1.0,True,True,True,0.978,23.945497512817383
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1447,random,300,80,True,20,1.0,True,True,True,0.98,22.230780601501465
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1558,random,300,80,True,22,1.0,True,True,True,0.978,22.589651346206665
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1669,random,300,80,True,21,1.0,True,True,True,0.9790000000000001,21.392528295516968
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1780,random,300,80,True,22,1.0,True,True,True,0.978,22.061333179473877
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1891,random,300,80,True,20,1.0,True,True,True,0.98,19.4295711517334
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,2002,random,300,80,True,22,1.0,True,True,True,0.978,22.208003044128418
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,2113,random,300,80,True,21,1.0,True,True,True,0.9790000000000001,20.745909214019775
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,4,grid,300,80,True,18,1.0,True,True,True,0.982,18.253727436065674
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,115,grid,300,80,True,18,1.0,True,True,True,0.982,18.80597710609436
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,226,grid,300,80,True,18,1.0,True,True,True,0.982,18.11149001121521
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,337,grid,300,80,True,17,1.0,True,True,True,0.9830000000000001,17.38375997543335
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,448,grid,300,80,True,19,1.0,True,True,True,0.9810000000000001,18.283029794692993
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,559,grid,300,80,True,18,1.0,True,True,True,0.982,51.6781690120697
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,670,grid,300,80,True,19,1.0,True,True,True,0.9810000000000001,64.45650672912598
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,781,grid,300,80,True,19,1.0,True,True,True,0.9810000000000001,67.62373399734497
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,892,grid,300,80,True,18,1.0,True,True,True,0.982,64.61347961425781
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1003,grid,300,80,True,91,0.9875,False,True,False,0.9065000000000001,175.7310688495636
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1114,grid,300,80,True,19,1.0,True,True,True,0.9810000000000001,60.41130828857422
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1225,grid,300,80,True,18,1.0,True,True,True,0.982,58.38276982307434
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1336,grid,300,80,True,19,1.0,True,True,True,0.9810000000000001,59.49754762649536
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1447,grid,300,80,True,18,1.0,True,True,True,0.982,60.26554226875305
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1558,grid,300,80,True,19,1.0,True,True,True,0.9810000000000001,60.726969480514526
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1669,grid,300,80,True,18,1.0,True,True,True,0.982,59.2946720123291
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1780,grid,300,80,True,19,1.0,True,True,True,0.9810000000000001,64.31351494789124
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,1891,grid,300,80,True,18,1.0,True,True,True,0.982,58.95162343978882
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,2002,grid,300,80,True,18,1.0,True,True,True,0.982,64.89163827896118
+baseline_iga2018,IGA 2018 paper default,0.3,0.2,0.2,0.3,2113,grid,300,80,True,18,1.0,True,True,True,0.982,61.08731746673584
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,4,random,300,80,True,23,1.0,True,True,True,0.9808333333333333,73.71628379821777
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,115,random,300,80,True,21,1.0,True,True,True,0.9824999999999999,70.77245330810547
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,226,random,300,80,True,23,1.0,True,True,True,0.9808333333333333,69.69983530044556
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,337,random,300,80,True,21,1.0,True,True,True,0.9824999999999999,67.10568976402283
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,448,random,300,80,True,20,1.0,True,True,True,0.9833333333333334,63.47222065925598
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,559,random,300,80,True,21,1.0,True,True,True,0.9824999999999999,66.45665216445923
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,670,random,300,80,True,21,1.0,True,True,True,0.9824999999999999,80.67392706871033
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,781,random,300,80,True,20,1.0,True,True,True,0.9833333333333334,72.79860734939575
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,892,random,300,80,True,21,1.0,True,True,True,0.9824999999999999,72.00492715835571
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1003,random,300,80,True,21,1.0,True,True,True,0.9824999999999999,70.3452639579773
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1114,random,300,80,True,21,1.0,True,True,True,0.9824999999999999,70.89190435409546
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1225,random,300,80,True,20,1.0,True,True,True,0.9833333333333334,64.71572351455688
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1336,random,300,80,True,20,1.0,True,True,True,0.9833333333333334,71.97955226898193
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1447,random,300,80,True,20,1.0,True,True,True,0.9833333333333334,69.1992404460907
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1558,random,300,80,True,22,1.0,True,True,True,0.9816666666666667,70.33709955215454
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1669,random,300,80,True,22,1.0,True,True,True,0.9816666666666667,64.81011772155762
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1780,random,300,80,True,21,1.0,True,True,True,0.9824999999999999,71.57418775558472
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1891,random,300,80,True,20,1.0,True,True,True,0.9833333333333334,67.81876826286316
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,2002,random,300,80,True,22,1.0,True,True,True,0.9816666666666667,75.50466871261597
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,2113,random,300,80,True,20,1.0,True,True,True,0.9833333333333334,69.73446917533875
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,4,grid,300,80,True,19,1.0,True,True,True,0.9841666666666666,61.595526695251465
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,115,grid,300,80,True,20,1.0,True,True,True,0.9833333333333334,63.94530725479126
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,226,grid,300,80,True,18,1.0,True,True,True,0.985,60.441495418548584
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,337,grid,300,80,True,18,1.0,True,True,True,0.985,58.549179553985596
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,448,grid,300,80,True,19,1.0,True,True,True,0.9841666666666666,57.876002073287964
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,559,grid,300,80,True,18,1.0,True,True,True,0.985,59.0340518951416
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,670,grid,300,80,True,19,1.0,True,True,True,0.9841666666666666,63.23893451690674
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,781,grid,300,80,True,19,1.0,True,True,True,0.9841666666666666,65.0622546672821
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,892,grid,300,80,True,19,1.0,True,True,True,0.9841666666666666,65.35198593139648
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1003,grid,300,80,True,90,0.9875,False,True,False,0.921875,185.3958101272583
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1114,grid,300,80,True,18,1.0,True,True,True,0.985,65.04569959640503
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1225,grid,300,80,True,17,1.0,True,True,True,0.9858333333333333,59.74734807014465
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1336,grid,300,80,True,19,1.0,True,True,True,0.9841666666666666,63.179675340652466
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1447,grid,300,80,True,18,1.0,True,True,True,0.985,63.0010871887207
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1558,grid,300,80,True,19,1.0,True,True,True,0.9841666666666666,65.51153302192688
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1669,grid,300,80,True,18,1.0,True,True,True,0.985,3727.390716791153
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1780,grid,300,80,True,18,1.0,True,True,True,0.985,67.18386816978455
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,1891,grid,300,80,True,18,1.0,True,True,True,0.985,57.251086950302124
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,2002,grid,300,80,True,19,1.0,True,True,True,0.9841666666666666,62.75785231590271
+equal_weights,Equal importance to all objectives,0.25,0.25,0.25,0.25,2113,grid,300,80,True,19,1.0,True,True,True,0.9841666666666666,60.916237115859985
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,4,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,69.14655351638794
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,115,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,75.47312712669373
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,226,random,300,80,True,23,1.0,True,True,True,0.9846666666666666,69.6986346244812
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,337,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,70.42761707305908
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,448,random,300,80,True,19,1.0,True,True,True,0.9873333333333334,62.67668104171753
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,559,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,68.07062268257141
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,670,random,300,80,True,23,1.0,True,True,True,0.9846666666666666,67.29395747184753
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,781,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,68.13205695152283
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,892,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,64.9680745601654
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1003,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,24.448735237121582
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1114,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,71.07877707481384
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1225,random,300,80,True,19,1.0,True,True,True,0.9873333333333334,66.15023970603943
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1336,random,300,80,True,23,1.0,True,True,True,0.9846666666666666,64.60754871368408
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1447,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,38.74460697174072
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1558,random,300,80,True,21,1.0,True,True,True,0.986,21.13595676422119
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1669,random,300,80,True,21,1.0,True,True,True,0.986,22.738941192626953
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1780,random,300,80,True,23,1.0,True,True,True,0.9846666666666666,24.75351333618164
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1891,random,300,80,True,21,1.0,True,True,True,0.986,21.942834854125977
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,2002,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,22.215376138687134
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,2113,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,21.918036460876465
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,4,grid,300,80,True,20,1.0,True,True,True,0.9866666666666666,19.279927968978882
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,115,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,21.75843334197998
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,226,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,20.110438108444214
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,337,grid,300,80,True,18,1.0,True,True,True,0.988,20.9360830783844
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,448,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,20.307111501693726
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,559,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,20.67191791534424
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,670,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,20.86227297782898
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,781,grid,300,80,True,18,1.0,True,True,True,0.988,19.81693172454834
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,892,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,20.21384596824646
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1003,grid,300,80,True,99,0.9875,False,True,False,0.929,59.12536263465881
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1114,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,20.10035514831543
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1225,grid,300,80,True,18,1.0,True,True,True,0.988,19.419143438339233
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1336,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,20.0920627117157
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1447,grid,300,80,True,18,1.0,True,True,True,0.988,19.457833528518677
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1558,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,20.00203275680542
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1669,grid,300,80,True,17,1.0,True,True,True,0.9886666666666666,17.776064157485962
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1780,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,18.929062604904175
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,1891,grid,300,80,True,18,1.0,True,True,True,0.988,18.76198983192444
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,2002,grid,300,80,True,17,1.0,True,True,True,0.9886666666666666,17.98503279685974
+coverage_high,High coverage priority,0.2,0.4,0.2,0.2,2113,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.448686361312866
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,4,random,300,80,True,21,1.0,True,True,True,0.993,21.672793865203857
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,115,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,25.604124069213867
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,226,random,300,80,True,21,1.0,True,True,True,0.993,24.518483877182007
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,337,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,21.32981038093567
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,448,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,21.252034425735474
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,559,random,300,80,True,21,1.0,True,True,True,0.993,21.076517581939697
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,670,random,300,80,True,21,1.0,True,True,True,0.993,25.490381479263306
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,781,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,21.501211881637573
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,892,random,300,80,True,19,1.0,True,True,True,0.9936666666666666,22.275641441345215
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1003,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,23.08655285835266
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1114,random,300,80,True,21,1.0,True,True,True,0.993,22.599916696548462
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1225,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,20.770296096801758
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1336,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,22.516077756881714
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1447,random,300,80,True,21,1.0,True,True,True,0.993,21.99247646331787
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1558,random,300,80,True,21,1.0,True,True,True,0.993,21.334688425064087
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1669,random,300,80,True,21,1.0,True,True,True,0.993,22.538919687271118
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1780,random,300,80,True,21,1.0,True,True,True,0.993,22.40730118751526
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1891,random,300,80,True,21,1.0,True,True,True,0.993,21.9659583568573
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,2002,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,22.5090389251709
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,2113,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,22.47168803215027
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,4,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,19.783270835876465
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,115,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,19.718825817108154
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,226,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,19.213125705718994
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,337,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,19.37834095954895
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,448,grid,300,80,True,17,1.0,True,True,True,0.9943333333333334,18.386487007141113
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,559,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,20.676844835281372
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,670,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,19.470195055007935
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,781,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,19.750871896743774
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,892,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,19.230287075042725
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1003,grid,300,80,True,97,0.9875,False,True,False,0.9601666666666667,498.48762559890747
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1114,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,19.486459493637085
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1225,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,18.996727466583252
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1336,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,20.958285093307495
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1447,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,19.582655429840088
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1558,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,20.20910143852234
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1669,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,18.762626886367798
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1780,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,18.35238814353943
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,1891,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,19.03268003463745
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,2002,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,19.51062297821045
+coverage_dominant,Coverage dominant,0.1,0.6,0.2,0.1,2113,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,18.793271780014038
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,4,random,300,80,True,22,1.0,True,True,True,0.9706666666666666,20.53037738800049
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,115,random,300,80,True,22,1.0,True,True,True,0.9706666666666666,23.470669269561768
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,226,random,300,80,True,21,1.0,True,True,True,0.972,22.79682970046997
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,337,random,300,80,True,21,1.0,True,True,True,0.972,23.604184865951538
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,448,random,300,80,True,21,1.0,True,True,True,0.972,21.168858766555786
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,559,random,300,80,True,22,1.0,True,True,True,0.9706666666666666,22.830838918685913
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,670,random,300,80,True,23,1.0,True,True,True,0.9693333333333334,23.68534517288208
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,781,random,300,80,True,21,1.0,True,True,True,0.972,20.490769386291504
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,892,random,300,80,True,20,1.0,True,True,True,0.9733333333333334,21.07719588279724
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1003,random,300,80,True,22,1.0,True,True,True,0.9706666666666666,22.612380981445312
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1114,random,300,80,True,22,1.0,True,True,True,0.9706666666666666,22.43362307548523
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1225,random,300,80,True,20,1.0,True,True,True,0.9733333333333334,20.250433206558228
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1336,random,300,80,True,22,1.0,True,True,True,0.9706666666666666,22.254746437072754
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1447,random,300,80,True,22,1.0,True,True,True,0.9706666666666666,22.596139192581177
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1558,random,300,80,True,22,1.0,True,True,True,0.9706666666666666,22.801546812057495
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1669,random,300,80,True,21,1.0,True,True,True,0.972,23.185883045196533
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1780,random,300,80,True,21,1.0,True,True,True,0.972,20.893284797668457
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1891,random,300,80,True,21,1.0,True,True,True,0.972,21.598838090896606
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,2002,random,300,80,True,22,1.0,True,True,True,0.9706666666666666,22.24095869064331
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,2113,random,300,80,True,20,1.0,True,True,True,0.9733333333333334,21.69853448867798
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,4,grid,300,80,True,20,1.0,True,True,True,0.9733333333333334,18.813584327697754
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,115,grid,300,80,True,19,1.0,True,True,True,0.9746666666666666,19.626188278198242
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,226,grid,300,80,True,18,1.0,True,True,True,0.976,16.556964635849
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,337,grid,300,80,True,18,1.0,True,True,True,0.976,18.14691710472107
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,448,grid,300,80,True,19,1.0,True,True,True,0.9746666666666666,18.582849502563477
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,559,grid,300,80,True,18,1.0,True,True,True,0.976,19.621957063674927
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,670,grid,300,80,True,19,1.0,True,True,True,0.9746666666666666,20.77901005744934
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,781,grid,300,80,True,19,1.0,True,True,True,0.9746666666666666,20.35783863067627
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,892,grid,300,80,True,19,1.0,True,True,True,0.9746666666666666,19.491206407546997
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1003,grid,300,80,True,102,0.9875,False,True,False,0.8614999999999999,58.22825050354004
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1114,grid,300,80,True,19,1.0,True,True,True,0.9746666666666666,18.848145961761475
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1225,grid,300,80,True,17,1.0,True,True,True,0.9773333333333334,18.3745379447937
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1336,grid,300,80,True,18,1.0,True,True,True,0.976,19.04670476913452
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1447,grid,300,80,True,18,1.0,True,True,True,0.976,18.290817260742188
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1558,grid,300,80,True,18,1.0,True,True,True,0.976,17.963404655456543
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1669,grid,300,80,True,19,1.0,True,True,True,0.9746666666666666,18.384566068649292
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1780,grid,300,80,True,19,1.0,True,True,True,0.9746666666666666,18.330186128616333
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,1891,grid,300,80,True,17,1.0,True,True,True,0.9773333333333334,17.549992084503174
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,2002,grid,300,80,True,18,1.0,True,True,True,0.976,18.394068002700806
+active_min_high,High active-node minimization,0.4,0.2,0.2,0.2,2113,grid,300,80,True,19,1.0,True,True,True,0.9746666666666666,17.9337739944458
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,4,random,300,80,True,23,1.0,True,True,True,0.9616666666666666,21.910715341567993
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,115,random,300,80,True,21,1.0,True,True,True,0.965,20.528693437576294
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,226,random,300,80,True,22,1.0,True,True,True,0.9633333333333333,21.357017040252686
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,337,random,300,80,True,22,1.0,True,True,True,0.9633333333333333,20.258863925933838
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,448,random,300,80,True,19,1.0,True,True,True,0.9683333333333334,18.23704242706299
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,559,random,300,80,True,21,1.0,True,True,True,0.965,19.621293306350708
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,670,random,300,80,True,22,1.0,True,True,True,0.9633333333333333,22.23621940612793
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,781,random,300,80,True,20,1.0,True,True,True,0.9666666666666667,20.04011058807373
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,892,random,300,80,True,20,1.0,True,True,True,0.9666666666666667,20.73004961013794
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1003,random,300,80,True,22,1.0,True,True,True,0.9633333333333333,22.00073552131653
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1114,random,300,80,True,21,1.0,True,True,True,0.965,19.75691294670105
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1225,random,300,80,True,18,1.0,True,True,True,0.9699999999999999,18.31036686897278
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1336,random,300,80,True,20,1.0,True,True,True,0.9666666666666667,20.655226469039917
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1447,random,300,80,True,21,1.0,True,True,True,0.965,22.982652187347412
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1558,random,300,80,True,21,1.0,True,True,True,0.965,23.386397123336792
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1669,random,300,80,True,23,1.0,True,True,True,0.9616666666666666,24.556334495544434
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1780,random,300,80,True,22,1.0,True,True,True,0.9633333333333333,22.51988697052002
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1891,random,300,80,True,20,1.0,True,True,True,0.9666666666666667,20.452605724334717
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,2002,random,300,80,True,22,1.0,True,True,True,0.9633333333333333,22.108564138412476
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,2113,random,300,80,True,20,1.0,True,True,True,0.9666666666666667,21.659346342086792
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,4,grid,300,80,True,20,1.0,True,True,True,0.9666666666666667,19.268903493881226
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,115,grid,300,80,True,19,1.0,True,True,True,0.9683333333333334,21.89839744567871
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,226,grid,300,80,True,18,1.0,True,True,True,0.9699999999999999,18.42068576812744
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,337,grid,300,80,True,17,1.0,True,True,True,0.9716666666666666,19.582305908203125
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,448,grid,300,80,True,19,1.0,True,True,True,0.9683333333333334,20.43670678138733
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,559,grid,300,80,True,19,1.0,True,True,True,0.9683333333333334,19.130175352096558
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,670,grid,300,80,True,20,1.0,True,True,True,0.9666666666666667,18.954811573028564
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,781,grid,300,80,True,18,1.0,True,True,True,0.9699999999999999,19.40929341316223
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,892,grid,300,80,True,20,1.0,True,True,True,0.9666666666666667,20.80564284324646
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1003,grid,300,80,True,102,0.9875,False,True,False,0.8275,58.32719922065735
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1114,grid,300,80,True,19,1.0,True,True,True,0.9683333333333334,19.35149359703064
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1225,grid,300,80,True,18,1.0,True,True,True,0.9699999999999999,19.46016216278076
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1336,grid,300,80,True,19,1.0,True,True,True,0.9683333333333334,19.926637887954712
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1447,grid,300,80,True,18,1.0,True,True,True,0.9699999999999999,18.915723085403442
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1558,grid,300,80,True,18,1.0,True,True,True,0.9699999999999999,19.847302198410034
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1669,grid,300,80,True,17,1.0,True,True,True,0.9716666666666666,18.249464988708496
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1780,grid,300,80,True,19,1.0,True,True,True,0.9683333333333334,19.158726453781128
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,1891,grid,300,80,True,18,1.0,True,True,True,0.9699999999999999,18.433379411697388
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,2002,grid,300,80,True,18,1.0,True,True,True,0.9699999999999999,19.39381456375122
+active_min_dominant,Active-node minimization dominant,0.5,0.2,0.2,0.1,2113,grid,300,80,True,18,1.0,True,True,True,0.9699999999999999,18.838903188705444
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,4,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,19.746963262557983
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,115,random,300,80,True,21,1.0,True,True,True,0.986,18.837843894958496
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,226,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,22.72452712059021
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,337,random,300,80,True,21,1.0,True,True,True,0.986,20.76180338859558
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,448,random,300,80,True,19,1.0,True,True,True,0.9873333333333334,18.850862503051758
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,559,random,300,80,True,20,1.0,True,True,True,0.9866666666666668,20.105913400650024
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,670,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,22.770780563354492
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,781,random,300,80,True,20,1.0,True,True,True,0.9866666666666668,20.19282078742981
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,892,random,300,80,True,20,1.0,True,True,True,0.9866666666666668,20.128798723220825
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1003,random,300,80,True,21,1.0,True,True,True,0.986,20.321370363235474
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1114,random,300,80,True,21,1.0,True,True,True,0.986,21.602838277816772
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1225,random,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.945313215255737
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1336,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,21.868706703186035
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1447,random,300,80,True,21,1.0,True,True,True,0.986,22.05975365638733
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1558,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,21.199476957321167
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1669,random,300,80,True,21,1.0,True,True,True,0.986,22.623356819152832
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1780,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,21.04726266860962
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1891,random,300,80,True,21,1.0,True,True,True,0.986,21.872796535491943
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,2002,random,300,80,True,21,1.0,True,True,True,0.986,22.160853624343872
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,2113,random,300,80,True,19,1.0,True,True,True,0.9873333333333334,20.993030786514282
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,4,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,18.85084056854248
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,115,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.71635675430298
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,226,grid,300,80,True,17,1.0,True,True,True,0.9886666666666668,17.715476036071777
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,337,grid,300,80,True,17,1.0,True,True,True,0.9886666666666668,18.20121479034424
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,448,grid,300,80,True,18,1.0,True,True,True,0.988,20.99968147277832
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,559,grid,300,80,True,18,1.0,True,True,True,0.988,18.45864510536194
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,670,grid,300,80,True,20,1.0,True,True,True,0.9866666666666668,19.23613142967224
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,781,grid,300,80,True,18,1.0,True,True,True,0.988,18.61650037765503
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,892,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.10409927368164
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1003,grid,300,80,True,97,0.9875,False,True,False,0.9328333333333334,56.89690399169922
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1114,grid,300,80,True,20,1.0,True,True,True,0.9866666666666668,19.29610538482666
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1225,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.46803879737854
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1336,grid,300,80,True,20,1.0,True,True,True,0.9866666666666668,19.426979780197144
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1447,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.169572591781616
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1558,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.530377864837646
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1669,grid,300,80,True,18,1.0,True,True,True,0.988,18.61304759979248
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1780,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,18.771367073059082
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,1891,grid,300,80,True,18,1.0,True,True,True,0.988,18.16383981704712
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,2002,grid,300,80,True,20,1.0,True,True,True,0.9866666666666668,19.596170902252197
+connectivity_high,High connectivity priority,0.2,0.2,0.4,0.2,2113,grid,300,80,True,18,1.0,True,True,True,0.988,18.894256591796875
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,4,random,300,80,True,22,1.0,True,True,True,0.9889999999999999,23.97813105583191
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,115,random,300,80,True,22,1.0,True,True,True,0.9889999999999999,21.502986431121826
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,226,random,300,80,True,22,1.0,True,True,True,0.9889999999999999,22.454142570495605
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,337,random,300,80,True,20,1.0,True,True,True,0.99,21.362355947494507
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,448,random,300,80,True,20,1.0,True,True,True,0.99,20.225967168807983
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,559,random,300,80,True,21,1.0,True,True,True,0.9895,22.467796802520752
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,670,random,300,80,True,22,1.0,True,True,True,0.9889999999999999,22.34609031677246
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,781,random,300,80,True,21,1.0,True,True,True,0.9895,20.85137414932251
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,892,random,300,80,True,20,1.0,True,True,True,0.99,20.875154733657837
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1003,random,300,80,True,22,1.0,True,True,True,0.9889999999999999,22.510680437088013
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1114,random,300,80,True,21,1.0,True,True,True,0.9895,23.15476393699646
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1225,random,300,80,True,20,1.0,True,True,True,0.99,19.81035327911377
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1336,random,300,80,True,21,1.0,True,True,True,0.9895,21.713274002075195
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1447,random,300,80,True,21,1.0,True,True,True,0.9895,20.87639045715332
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1558,random,300,80,True,21,1.0,True,True,True,0.9895,26.086395740509033
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1669,random,300,80,True,21,1.0,True,True,True,0.9895,67.53495621681213
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1780,random,300,80,True,22,1.0,True,True,True,0.9889999999999999,1877.2001407146454
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1891,random,300,80,True,19,1.0,True,True,True,0.9904999999999999,65.78178644180298
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,2002,random,300,80,True,21,1.0,True,True,True,0.9895,68.45619249343872
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,2113,random,300,80,True,20,1.0,True,True,True,0.99,65.05006718635559
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,4,grid,300,80,True,19,1.0,True,True,True,0.9904999999999999,61.42358684539795
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,115,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,61.30729365348816
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,226,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,57.1499502658844
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,337,grid,300,80,True,19,1.0,True,True,True,0.9904999999999999,63.006354570388794
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,448,grid,300,80,True,19,1.0,True,True,True,0.9904999999999999,59.53929829597473
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,559,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,61.737154483795166
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,670,grid,300,80,True,19,1.0,True,True,True,0.9904999999999999,59.08515453338623
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,781,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,62.33349585533142
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,892,grid,300,80,True,19,1.0,True,True,True,0.9904999999999999,61.673280239105225
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1003,grid,300,80,True,104,0.9875,False,True,False,0.9461249999999999,193.01760935783386
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1114,grid,300,80,True,19,1.0,True,True,True,0.9904999999999999,63.340123414993286
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1225,grid,300,80,True,17,1.0,True,True,True,0.9915,65.60140299797058
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1336,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,64.24104690551758
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1447,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,63.44410586357117
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1558,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,62.823925256729126
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1669,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,64.46349310874939
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1780,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,63.414374589920044
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,1891,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,61.46250653266907
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,2002,grid,300,80,True,17,1.0,True,True,True,0.9915,30.143774032592773
+connectivity_dominant,Connectivity dominant,0.15,0.15,0.5,0.2,2113,grid,300,80,True,18,1.0,True,True,True,0.9909999999999999,20.11269450187683
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,4,random,300,80,True,21,1.0,True,True,True,0.9860000000000001,22.68789505958557
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,115,random,300,80,True,21,1.0,True,True,True,0.9860000000000001,22.675557851791382
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,226,random,300,80,True,23,1.0,True,True,True,0.9846666666666667,21.1452956199646
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,337,random,300,80,True,20,1.0,True,True,True,0.9866666666666667,20.69793462753296
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,448,random,300,80,True,21,1.0,True,True,True,0.9860000000000001,20.09477663040161
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,559,random,300,80,True,21,1.0,True,True,True,0.9860000000000001,20.991151094436646
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,670,random,300,80,True,23,1.0,True,True,True,0.9846666666666667,25.184179067611694
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,781,random,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.69120955467224
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,892,random,300,80,True,20,1.0,True,True,True,0.9866666666666667,22.49891424179077
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1003,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,22.151174783706665
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1114,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,19.451205015182495
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1225,random,300,80,True,19,1.0,True,True,True,0.9873333333333334,18.46142268180847
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1336,random,300,80,True,21,1.0,True,True,True,0.9860000000000001,20.378309726715088
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1447,random,300,80,True,21,1.0,True,True,True,0.9860000000000001,23.22455883026123
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1558,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,22.938815355300903
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1669,random,300,80,True,22,1.0,True,True,True,0.9853333333333334,24.360230684280396
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1780,random,300,80,True,20,1.0,True,True,True,0.9866666666666667,21.953147649765015
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1891,random,300,80,True,20,1.0,True,True,True,0.9866666666666667,19.836588382720947
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,2002,random,300,80,True,21,1.0,True,True,True,0.9860000000000001,22.956359148025513
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,2113,random,300,80,True,21,1.0,True,True,True,0.9860000000000001,20.28775429725647
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,4,grid,300,80,True,20,1.0,True,True,True,0.9866666666666667,20.74199104309082
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,115,grid,300,80,True,20,1.0,True,True,True,0.9866666666666667,20.2124445438385
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,226,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.565926790237427
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,337,grid,300,80,True,18,1.0,True,True,True,0.9880000000000001,22.153247117996216
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,448,grid,300,80,True,18,1.0,True,True,True,0.9880000000000001,18.739693880081177
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,559,grid,300,80,True,17,1.0,True,True,True,0.9886666666666667,17.660233974456787
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,670,grid,300,80,True,20,1.0,True,True,True,0.9866666666666667,20.61467742919922
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,781,grid,300,80,True,18,1.0,True,True,True,0.9880000000000001,18.339343786239624
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,892,grid,300,80,True,18,1.0,True,True,True,0.9880000000000001,19.263139724731445
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1003,grid,300,80,True,88,0.9875,False,True,False,0.9388333333333333,53.90772843360901
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1114,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,18.128698110580444
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1225,grid,300,80,True,18,1.0,True,True,True,0.9880000000000001,18.86523675918579
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1336,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.367757081985474
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1447,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,19.44610357284546
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1558,grid,300,80,True,18,1.0,True,True,True,0.9880000000000001,18.612682580947876
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1669,grid,300,80,True,18,1.0,True,True,True,0.9880000000000001,17.993411779403687
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1780,grid,300,80,True,20,1.0,True,True,True,0.9866666666666667,19.41240406036377
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,1891,grid,300,80,True,18,1.0,True,True,True,0.9880000000000001,17.8857901096344
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,2002,grid,300,80,True,18,1.0,True,True,True,0.9880000000000001,18.539873361587524
+energy_high,High energy balance priority,0.2,0.2,0.2,0.4,2113,grid,300,80,True,19,1.0,True,True,True,0.9873333333333334,18.849529504776
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,4,random,300,80,True,21,1.0,True,True,True,0.9930000000000001,21.470030784606934
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,115,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,21.334355354309082
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,226,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,20.20333981513977
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,337,random,300,80,True,21,1.0,True,True,True,0.9930000000000001,19.553784608840942
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,448,random,300,80,True,20,1.0,True,True,True,0.9933333333333334,20.138444185256958
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,559,random,300,80,True,21,1.0,True,True,True,0.9930000000000001,18.702951431274414
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,670,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,21.851232051849365
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,781,random,300,80,True,21,1.0,True,True,True,0.9930000000000001,21.529907703399658
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,892,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,21.76902198791504
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1003,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,22.817001581192017
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1114,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,20.31097722053528
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1225,random,300,80,True,19,1.0,True,True,True,0.9936666666666667,19.16685461997986
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1336,random,300,80,True,21,1.0,True,True,True,0.9930000000000001,20.85875415802002
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1447,random,300,80,True,21,1.0,True,True,True,0.9930000000000001,19.38630175590515
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1558,random,300,80,True,21,1.0,True,True,True,0.9930000000000001,20.603732109069824
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1669,random,300,80,True,20,1.0,True,True,True,0.9933333333333334,21.469001054763794
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1780,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,20.876076459884644
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1891,random,300,80,True,20,1.0,True,True,True,0.9933333333333334,18.613622426986694
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,2002,random,300,80,True,22,1.0,True,True,True,0.9926666666666667,22.75990080833435
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,2113,random,300,80,True,19,1.0,True,True,True,0.9936666666666667,19.961931228637695
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,4,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,18.845690488815308
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,115,grid,300,80,True,20,1.0,True,True,True,0.9933333333333334,19.09904384613037
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,226,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,17.845542907714844
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,337,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,18.3884060382843
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,448,grid,300,80,True,18,1.0,True,True,True,0.994,19.122963905334473
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,559,grid,300,80,True,18,1.0,True,True,True,0.994,19.128047943115234
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,670,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,20.19881296157837
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,781,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,19.64329171180725
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,892,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,19.7085919380188
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1003,grid,300,80,True,101,0.9875,False,True,False,0.9638333333333333,59.09286618232727
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1114,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,19.280805826187134
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1225,grid,300,80,True,17,1.0,True,True,True,0.9943333333333333,18.754777431488037
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1336,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,20.462363958358765
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1447,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,21.692583322525024
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1558,grid,300,80,True,18,1.0,True,True,True,0.994,18.332070350646973
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1669,grid,300,80,True,17,1.0,True,True,True,0.9943333333333333,19.634741067886353
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1780,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,20.660112619400024
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,1891,grid,300,80,True,18,1.0,True,True,True,0.994,18.876050233840942
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,2002,grid,300,80,True,18,1.0,True,True,True,0.994,19.60810613632202
+energy_dominant,Energy balance dominant,0.1,0.2,0.2,0.5,2113,grid,300,80,True,19,1.0,True,True,True,0.9936666666666667,20.215434312820435
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,4,random,300,80,True,21,1.0,True,True,True,0.986,20.5152587890625
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,115,random,300,80,True,22,1.0,True,True,True,0.9853333333333333,20.22785449028015
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,226,random,300,80,True,22,1.0,True,True,True,0.9853333333333333,19.888139486312866
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,337,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,21.148588180541992
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,448,random,300,80,True,19,1.0,True,True,True,0.9873333333333333,21.006572008132935
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,559,random,300,80,True,21,1.0,True,True,True,0.986,22.471498250961304
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,670,random,300,80,True,21,1.0,True,True,True,0.986,23.447131872177124
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,781,random,300,80,True,19,1.0,True,True,True,0.9873333333333333,21.63544726371765
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,892,random,300,80,True,21,1.0,True,True,True,0.986,22.404524326324463
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1003,random,300,80,True,21,1.0,True,True,True,0.986,22.18195343017578
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1114,random,300,80,True,22,1.0,True,True,True,0.9853333333333333,23.381499528884888
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1225,random,300,80,True,18,1.0,True,True,True,0.988,19.588102340698242
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1336,random,300,80,True,22,1.0,True,True,True,0.9853333333333333,23.09384059906006
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1447,random,300,80,True,21,1.0,True,True,True,0.986,21.872708797454834
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1558,random,300,80,True,21,1.0,True,True,True,0.986,21.938021659851074
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1669,random,300,80,True,21,1.0,True,True,True,0.986,21.97071099281311
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1780,random,300,80,True,22,1.0,True,True,True,0.9853333333333333,22.203471183776855
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1891,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,21.486918210983276
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,2002,random,300,80,True,21,1.0,True,True,True,0.986,22.48919153213501
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,2113,random,300,80,True,20,1.0,True,True,True,0.9866666666666666,19.723886728286743
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,4,grid,300,80,True,19,1.0,True,True,True,0.9873333333333333,19.20366144180298
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,115,grid,300,80,True,20,1.0,True,True,True,0.9866666666666666,20.032991647720337
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,226,grid,300,80,True,18,1.0,True,True,True,0.988,18.30795669555664
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,337,grid,300,80,True,18,1.0,True,True,True,0.988,18.94421410560608
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,448,grid,300,80,True,19,1.0,True,True,True,0.9873333333333333,20.60448932647705
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,559,grid,300,80,True,17,1.0,True,True,True,0.9886666666666666,18.82688570022583
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,670,grid,300,80,True,19,1.0,True,True,True,0.9873333333333333,19.861053943634033
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,781,grid,300,80,True,19,1.0,True,True,True,0.9873333333333333,19.187437534332275
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,892,grid,300,80,True,20,1.0,True,True,True,0.9866666666666666,19.79238772392273
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1003,grid,300,80,True,101,0.9875,False,True,False,0.9282916666666666,61.038206338882446
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1114,grid,300,80,True,19,1.0,True,True,True,0.9873333333333333,20.11283230781555
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1225,grid,300,80,True,18,1.0,True,True,True,0.988,20.63334059715271
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1336,grid,300,80,True,18,1.0,True,True,True,0.988,20.35220456123352
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1447,grid,300,80,True,18,1.0,True,True,True,0.988,19.267372369766235
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1558,grid,300,80,True,19,1.0,True,True,True,0.9873333333333333,20.095879316329956
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1669,grid,300,80,True,18,1.0,True,True,True,0.988,18.466642141342163
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1780,grid,300,80,True,20,1.0,True,True,True,0.9866666666666666,19.076813220977783
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,1891,grid,300,80,True,17,1.0,True,True,True,0.9886666666666666,18.842784881591797
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,2002,grid,300,80,True,18,1.0,True,True,True,0.988,19.492562532424927
+cov_conn_focus,Coverage + Connectivity focus,0.2,0.35,0.35,0.1,2113,grid,300,80,True,18,1.0,True,True,True,0.988,19.217081785202026
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,4,random,300,80,True,21,1.0,True,True,True,0.9754999999999999,20.55895185470581
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,115,random,300,80,True,21,1.0,True,True,True,0.9754999999999999,22.64481472969055
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,226,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,21.086345911026
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,337,random,300,80,True,20,1.0,True,True,True,0.9766666666666667,20.342220067977905
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,448,random,300,80,True,21,1.0,True,True,True,0.9754999999999999,20.8673152923584
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,559,random,300,80,True,20,1.0,True,True,True,0.9766666666666667,20.82039213180542
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,670,random,300,80,True,21,1.0,True,True,True,0.9754999999999999,23.50705361366272
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,781,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,24.593322038650513
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,892,random,300,80,True,21,1.0,True,True,True,0.9754999999999999,22.404095888137817
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1003,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,23.866424560546875
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1114,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,24.046396255493164
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1225,random,300,80,True,18,1.0,True,True,True,0.979,18.57717275619507
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1336,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,24.94034767150879
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1447,random,300,80,True,21,1.0,True,True,True,0.9754999999999999,21.826817750930786
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1558,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,19.35761547088623
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1669,random,300,80,True,21,1.0,True,True,True,0.9754999999999999,22.600178241729736
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1780,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,23.13658881187439
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1891,random,300,80,True,21,1.0,True,True,True,0.9754999999999999,21.81676149368286
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,2002,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,23.01853346824646
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,2113,random,300,80,True,19,1.0,True,True,True,0.9778333333333333,20.009389400482178
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,4,grid,300,80,True,20,1.0,True,True,True,0.9766666666666667,20.542547464370728
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,115,grid,300,80,True,18,1.0,True,True,True,0.979,19.386780977249146
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,226,grid,300,80,True,18,1.0,True,True,True,0.979,17.614638566970825
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,337,grid,300,80,True,18,1.0,True,True,True,0.979,20.34443211555481
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,448,grid,300,80,True,18,1.0,True,True,True,0.979,17.64144992828369
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,559,grid,300,80,True,18,1.0,True,True,True,0.979,19.48794436454773
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,670,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,21.192778825759888
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,781,grid,300,80,True,20,1.0,True,True,True,0.9766666666666667,19.530593156814575
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,892,grid,300,80,True,18,1.0,True,True,True,0.979,19.49381399154663
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1003,grid,300,80,True,95,0.975,False,True,False,0.8854166666666666,60.977802753448486
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1114,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,19.09587025642395
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1225,grid,300,80,True,17,1.0,True,True,True,0.9801666666666666,19.928926706314087
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1336,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,19.445085763931274
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1447,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,19.89297842979431
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1558,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,19.302042484283447
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1669,grid,300,80,True,18,1.0,True,True,True,0.979,19.89718770980835
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1780,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,19.962119817733765
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,1891,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,19.896161794662476
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,2002,grid,300,80,True,18,1.0,True,True,True,0.979,20.870770692825317
+lifetime_focus,Lifetime focus (active min + energy),0.35,0.15,0.15,0.35,2113,grid,300,80,True,18,1.0,True,True,True,0.979,22.715861797332764
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,4,random,300,80,True,21,1.0,True,True,True,0.9509999999999998,25.087071418762207
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,115,random,300,80,True,22,1.0,True,True,True,0.9486666666666665,22.35123610496521
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,226,random,300,80,True,22,1.0,True,True,True,0.9486666666666665,22.136263847351074
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,337,random,300,80,True,20,1.0,True,True,True,0.9533333333333333,21.632317543029785
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,448,random,300,80,True,20,1.0,True,True,True,0.9533333333333333,22.23787808418274
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,559,random,300,80,True,21,1.0,True,True,True,0.9509999999999998,21.21556806564331
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,670,random,300,80,True,22,1.0,True,True,True,0.9486666666666665,26.872693061828613
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,781,random,300,80,True,21,1.0,True,True,True,0.9509999999999998,23.428527355194092
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,892,random,300,80,True,22,1.0,True,True,True,0.9486666666666665,25.278674364089966
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1003,random,300,80,True,21,1.0,True,True,True,0.9509999999999998,21.752007007598877
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1114,random,300,80,True,21,1.0,True,True,True,0.9509999999999998,21.20743441581726
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1225,random,300,80,True,20,1.0,True,True,True,0.9533333333333333,20.529648065567017
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1336,random,300,80,True,22,1.0,True,True,True,0.9486666666666665,23.183525800704956
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1447,random,300,80,True,21,1.0,True,True,True,0.9509999999999998,22.272308588027954
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1558,random,300,80,True,23,1.0,True,True,True,0.9463333333333332,21.467939853668213
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1669,random,300,80,True,21,1.0,True,True,True,0.9509999999999998,23.33271622657776
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1780,random,300,80,True,22,1.0,True,True,True,0.9486666666666665,21.793254852294922
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1891,random,300,80,True,21,1.0,True,True,True,0.9509999999999998,21.064860820770264
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,2002,random,300,80,True,22,1.0,True,True,True,0.9486666666666665,22.727022647857666
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,2113,random,300,80,True,19,1.0,True,True,True,0.9556666666666666,20.566251277923584
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,4,grid,300,80,True,20,1.0,True,True,True,0.9533333333333333,19.626449823379517
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,115,grid,300,80,True,20,1.0,True,True,True,0.9533333333333333,19.579630613327026
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,226,grid,300,80,True,19,1.0,True,True,True,0.9556666666666666,18.222697257995605
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,337,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,18.14527416229248
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,448,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,18.20534038543701
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,559,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,18.82175350189209
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,670,grid,300,80,True,19,1.0,True,True,True,0.9556666666666666,19.98381471633911
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,781,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,18.687342166900635
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,892,grid,300,80,True,19,1.0,True,True,True,0.9556666666666666,19.836435794830322
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1003,grid,300,80,True,91,0.9875,False,True,False,0.7864166666666665,55.884029150009155
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1114,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,18.247599601745605
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1225,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,18.624488353729248
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1336,grid,300,80,True,19,1.0,True,True,True,0.9556666666666666,19.537274837493896
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1447,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,20.26456093788147
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1558,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,19.457656145095825
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1669,grid,300,80,True,17,1.0,True,True,True,0.9603333333333333,17.971004724502563
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1780,grid,300,80,True,19,1.0,True,True,True,0.9556666666666666,19.583104610443115
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,1891,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,18.631747484207153
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,2002,grid,300,80,True,18,1.0,True,True,True,0.9579999999999999,18.088656425476074
+extreme_active_min,Extreme active minimization,0.7,0.1,0.1,0.1,2113,grid,300,80,True,19,1.0,True,True,True,0.9556666666666666,18.49586319923401
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,4,random,300,80,True,21,1.0,True,True,True,0.9929999999999999,24.57730269432068
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,115,random,300,80,True,22,1.0,True,True,True,0.9926666666666666,23.354857921600342
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,226,random,300,80,True,22,1.0,True,True,True,0.9926666666666666,23.57391881942749
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,337,random,300,80,True,21,1.0,True,True,True,0.9929999999999999,23.121765613555908
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,448,random,300,80,True,21,1.0,True,True,True,0.9929999999999999,23.735042095184326
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,559,random,300,80,True,21,1.0,True,True,True,0.9929999999999999,26.84732413291931
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,670,random,300,80,True,22,1.0,True,True,True,0.9926666666666666,27.162853002548218
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,781,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,21.58026623725891
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,892,random,300,80,True,21,1.0,True,True,True,0.9929999999999999,22.343629598617554
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1003,random,300,80,True,22,1.0,True,True,True,0.9926666666666666,21.89346671104431
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1114,random,300,80,True,21,1.0,True,True,True,0.9929999999999999,22.01768946647644
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1225,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,20.069713592529297
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1336,random,300,80,True,22,1.0,True,True,True,0.9926666666666666,20.979416370391846
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1447,random,300,80,True,22,1.0,True,True,True,0.9926666666666666,23.465046405792236
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1558,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,22.507887363433838
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1669,random,300,80,True,21,1.0,True,True,True,0.9929999999999999,23.79450249671936
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1780,random,300,80,True,22,1.0,True,True,True,0.9926666666666666,23.213549613952637
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1891,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,22.633378982543945
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,2002,random,300,80,True,22,1.0,True,True,True,0.9926666666666666,24.858094930648804
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,2113,random,300,80,True,20,1.0,True,True,True,0.9933333333333333,21.446820497512817
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,4,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,20.33839511871338
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,115,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,21.145368099212646
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,226,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,20.521498680114746
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,337,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,19.68615484237671
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,448,grid,300,80,True,17,1.0,True,True,True,0.9943333333333333,20.202826499938965
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,559,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,19.553906440734863
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,670,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,20.89510416984558
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,781,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,20.865294694900513
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,892,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,21.697186708450317
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1003,grid,300,80,True,98,0.9875,False,True,False,0.9585833333333333,61.35505414009094
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1114,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,20.7670316696167
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1225,grid,300,80,True,17,1.0,True,True,True,0.9943333333333333,19.745056867599487
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1336,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,20.855534553527832
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1447,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,20.021609783172607
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1558,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,19.87208104133606
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1669,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,20.292518138885498
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1780,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,20.441956281661987
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,1891,grid,300,80,True,18,1.0,True,True,True,0.9939999999999999,19.44426131248474
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,2002,grid,300,80,True,17,1.0,True,True,True,0.9943333333333333,19.856176614761353
+extreme_coverage,Extreme coverage focus,0.1,0.7,0.1,0.1,2113,grid,300,80,True,19,1.0,True,True,True,0.9936666666666666,19.578997373580933
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,4,random,300,80,True,21,1.0,True,True,True,0.9755,21.380099773406982
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,115,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,23.721505641937256
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,226,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,21.657172441482544
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,337,random,300,80,True,20,1.0,True,True,True,0.9766666666666666,20.573424816131592
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,448,random,300,80,True,20,1.0,True,True,True,0.9766666666666666,19.9758038520813
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,559,random,300,80,True,21,1.0,True,True,True,0.9755,21.427439212799072
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,670,random,300,80,True,21,1.0,True,True,True,0.9755,22.10318684577942
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,781,random,300,80,True,21,1.0,True,True,True,0.9755,21.770561933517456
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,892,random,300,80,True,20,1.0,True,True,True,0.9766666666666666,21.974774837493896
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1003,random,300,80,True,20,1.0,True,True,True,0.9766666666666666,22.48535656929016
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1114,random,300,80,True,21,1.0,True,True,True,0.9755,22.771722316741943
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1225,random,300,80,True,20,1.0,True,True,True,0.9766666666666666,20.253601551055908
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1336,random,300,80,True,21,1.0,True,True,True,0.9755,20.83553695678711
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1447,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,21.385011434555054
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1558,random,300,80,True,21,1.0,True,True,True,0.9755,21.039880990982056
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1669,random,300,80,True,21,1.0,True,True,True,0.9755,22.721307516098022
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1780,random,300,80,True,22,1.0,True,True,True,0.9743333333333333,21.225006818771362
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1891,random,300,80,True,20,1.0,True,True,True,0.9766666666666666,20.96270179748535
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,2002,random,300,80,True,21,1.0,True,True,True,0.9755,22.387065172195435
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,2113,random,300,80,True,19,1.0,True,True,True,0.9778333333333333,20.657113790512085
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,4,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,19.023560047149658
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,115,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,20.401387929916382
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,226,grid,300,80,True,17,1.0,True,True,True,0.9801666666666666,17.909908533096313
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,337,grid,300,80,True,18,1.0,True,True,True,0.9789999999999999,19.626238346099854
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,448,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,19.470951557159424
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,559,grid,300,80,True,17,1.0,True,True,True,0.9801666666666666,18.716144561767578
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,670,grid,300,80,True,18,1.0,True,True,True,0.9789999999999999,17.651066780090332
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,781,grid,300,80,True,18,1.0,True,True,True,0.9789999999999999,19.378864526748657
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,892,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,19.23454999923706
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1003,grid,300,80,True,101,0.9875,False,True,False,0.8777916666666667,58.6586217880249
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1114,grid,300,80,True,17,1.0,True,True,True,0.9801666666666666,18.589070320129395
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1225,grid,300,80,True,17,1.0,True,True,True,0.9801666666666666,18.371037483215332
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1336,grid,300,80,True,20,1.0,True,True,True,0.9766666666666666,19.110639810562134
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1447,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,18.90002965927124
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1558,grid,300,80,True,18,1.0,True,True,True,0.9789999999999999,18.749735355377197
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1669,grid,300,80,True,18,1.0,True,True,True,0.9789999999999999,18.65587854385376
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1780,grid,300,80,True,19,1.0,True,True,True,0.9778333333333333,18.44648575782776
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,1891,grid,300,80,True,17,1.0,True,True,True,0.9801666666666666,17.193513870239258
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,2002,grid,300,80,True,18,1.0,True,True,True,0.9789999999999999,18.9062602519989
+no_energy,No energy consideration,0.35,0.35,0.3,0.0,2113,grid,300,80,True,18,1.0,True,True,True,0.9789999999999999,18.602506160736084
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,4,random,300,80,True,154,1.0,True,True,True,1.0,25.19272232055664
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,115,random,300,80,True,156,1.0,True,True,True,1.0,30.252630949020386
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,226,random,300,80,True,155,1.0,True,True,True,1.0,21.59181571006775
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,337,random,300,80,True,164,1.0,True,True,True,1.0,22.8753924369812
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,448,random,300,80,True,161,1.0,True,True,True,1.0,22.42610192298889
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,559,random,300,80,True,160,1.0,True,True,True,1.0,23.236103773117065
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,670,random,300,80,True,163,1.0,True,True,True,1.0,26.429408311843872
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,781,random,300,80,True,149,1.0,True,True,True,1.0,25.146291494369507
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,892,random,300,80,True,149,1.0,True,True,True,1.0,23.22399592399597
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1003,random,300,80,True,145,1.0,True,True,True,1.0,26.90180277824402
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1114,random,300,80,True,153,1.0,True,True,True,1.0,24.487304210662842
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1225,random,300,80,True,151,1.0,True,True,True,1.0,22.783864736557007
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1336,random,300,80,True,152,1.0,True,True,True,1.0,24.509248971939087
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1447,random,300,80,True,155,1.0,True,True,True,1.0,24.11053204536438
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1558,random,300,80,True,149,1.0,True,True,True,1.0,28.54128861427307
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1669,random,300,80,True,143,1.0,True,True,True,1.0,28.583987712860107
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1780,random,300,80,True,154,1.0,True,True,True,1.0,26.9012553691864
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1891,random,300,80,True,163,1.0,True,True,True,1.0,23.94670557975769
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,2002,random,300,80,True,148,1.0,True,True,True,1.0,28.536131381988525
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,2113,random,300,80,True,155,1.0,True,True,True,1.0,24.386555194854736
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,4,grid,300,80,True,158,1.0,True,True,True,1.0,32.77412509918213
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,115,grid,300,80,True,139,1.0,True,True,True,1.0,27.598011255264282
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,226,grid,300,80,True,157,1.0,True,True,True,1.0,22.856076955795288
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,337,grid,300,80,True,140,1.0,True,True,True,1.0,23.49075150489807
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,448,grid,300,80,True,153,1.0,True,True,True,1.0,23.657353162765503
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,559,grid,300,80,True,160,1.0,True,True,True,1.0,19.093027591705322
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,670,grid,300,80,True,163,1.0,True,True,True,1.0,21.79586410522461
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,781,grid,300,80,True,148,1.0,True,True,True,1.0,33.58840322494507
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,892,grid,300,80,True,153,1.0,True,True,True,1.0,22.18462586402893
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1003,grid,300,80,True,154,0.9875,False,True,False,0.995625,98.8873655796051
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1114,grid,300,80,True,153,1.0,True,True,True,1.0,21.86446738243103
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1225,grid,300,80,True,141,1.0,True,True,True,1.0,20.293888092041016
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1336,grid,300,80,True,147,1.0,True,True,True,1.0,21.756349802017212
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1447,grid,300,80,True,151,1.0,True,True,True,1.0,21.603894233703613
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1558,grid,300,80,True,149,1.0,True,True,True,1.0,21.96471095085144
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1669,grid,300,80,True,143,1.0,True,True,True,1.0,20.198441743850708
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1780,grid,300,80,True,151,1.0,True,True,True,1.0,21.033394813537598
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,1891,grid,300,80,True,160,1.0,True,True,True,1.0,19.9858341217041
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,2002,grid,300,80,True,150,1.0,True,True,True,1.0,36.992045640945435
+no_active_min,No active minimization,0.0,0.35,0.35,0.3,2113,grid,300,80,True,149,1.0,True,True,True,1.0,24.46758270263672
